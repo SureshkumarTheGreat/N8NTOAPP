@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "n8n-mcp": {
+      "command": "npx",
+      "args": ["-y", "n8n-mcp"],
+      "env": {
+        "N8N_API_URL": "https://n8n.srv1274756.hstgr.cloud/api/v1",
+        "N8N_API_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMDRiM2ZkZi1iMDYzLTRmODUtYTUzNC0xYzdkZTE5ODJkZTIiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwianRpIjoiOGJiNjI0N2UtYjVjNi00YmM4LWFmZjgtMTcyNWU2NGQ1ZmZhIiwiaWF0IjoxNzczNjIzMTI5fQ.GojoKq3IXpiKwQ_3rsogxVkYfkck8p1jLD32B5ayvoU"
+      }
+    }
+  }
+}
